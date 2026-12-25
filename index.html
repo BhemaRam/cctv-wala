@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCTV Installation &amp; Service</title>
+<meta name="description" content="CCTV camera installation, repair aur AMC. Quote ke liye call ya WhatsApp karein.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header>
+  <a href="#home" class="logo"><i></i><span data-t="brand"></span></a>
+  <nav><a href="#services">Services</a><a href="#cameras">Cameras</a><a href="#packages">Packages</a><a href="#faq">FAQ</a></nav>
+  <a href="#quote" class="btn small">Quote lein</a>
+</header>
+<main>
+  <section id="home" class="hero">
+    <canvas id="cam3d" aria-label="3D CCTV camera, ghumane ke liye pakad kar kheenchein"></canvas>
+    <div class="hud" aria-hidden="true"><span class="rec">● REC</span><span id="clock"></span></div>
+    <div class="copy">
+      <p class="kicker"><span data-t="city"></span> mein CCTV service</p>
+      <h1 data-t="hero.title"></h1>
+      <p data-t="hero.text"></p>
+      <div class="row-btn"><a class="btn call">Call karein</a><a class="btn ghost wa">WhatsApp</a></div>
+    </div>
+  </section>
+  <div class="strip"><p class="sr">Brands</p><div id="marquee"></div></div>
+  <section class="hscroll" id="services"><div class="pin">
+    <h2>Hamari <em>services</em></h2><div id="cards" class="track"></div>
+  </div></section>
+  <section id="cameras" class="center">
+    <h2>Kaunsa <em>camera</em> kahan?</h2>
+    <div id="slider" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Camera types"></div>
+    <div class="ctrl"><button type="button" id="prev" aria-label="Pichhla">←</button><div id="pips"></div><button type="button" id="next" aria-label="Agla">→</button></div>
+  </section>
+  <section class="live">
+    <h2>Ek screen, <em>poori nazar</em></h2>
+    <p class="sub">Demo animation: aapke mobile par live view kuch aisa dikhta hai</p>
+    <div id="monitor"></div>
+  </section>
+  <section class="places"><h2>Kahan <em>lagate hain</em></h2><div id="places" class="grid"></div></section>
+  <section class="steps" id="steps"><div class="pin">
+    <canvas id="dots" aria-hidden="true"></canvas>
+    <div class="step-copy">
+      <p class="kicker">Kaam kaise hota hai</p>
+      <div id="stepText" aria-live="polite"><b></b><h2></h2><p></p></div>
+      <div id="stepNav"></div>
+    </div>
+  </div></section>
+  <section id="packages"><h2>Camera <em>packages</em></h2><div id="packs" class="grid"></div></section>
+  <section class="planner">
+    <h2>Camera <em>planner</em></h2>
+    <p class="sub">Recording ke liye kitni hard disk lagegi, andaaza lagayein</p>
+    <div class="box">
+      <label>Camera: <b id="nOut"></b><input type="range" id="n" min="1" max="16" value="4"></label>
+      <label>Recording ke din: <b id="dOut"></b><input type="range" id="d" min="3" max="60" value="15"></label>
+      <label>Quality<select id="q"><option value="2">2 MP</option><option value="4">4 MP</option></select></label>
+      <p class="result">Lagbhag <strong id="tb"></strong> hard disk</p>
+      <small>Andaaza: 24 ghante recording, H.265, 2 MP par 2 Mbps aur 4 MP par 4 Mbps. Asli zaroorat camera aur setting se badalti hai.</small>
+      <a class="btn wa" id="planWa">Is plan ka quote lein</a>
+    </div>
+  </section>
+  <section id="gallery"><h2>Hamara <em>kaam</em></h2><div id="photos" class="grid"></div></section>
+  <section id="reviews"><h2>Customer <em>reviews</em></h2><div id="revs" class="grid"></div></section>
+  <section id="faq" class="faq"><h2>FAQ</h2><p class="sub">Jawab ke liye button dabayein</p><div id="faqs"></div></section>
+  <section id="quote" class="quote">
+    <h2>Quote <em>lein</em></h2>
+    <p class="sub">Form bharein, message aapke WhatsApp par ban kar khulega. Bas Send dabayein.</p>
+    <form id="form">
+      <label>Naam<input name="naam" required autocomplete="name"></label>
+      <label>Mobile number<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" title="10 ank ka number" autocomplete="tel-national"></label>
+      <label>Area<input name="area" required></label>
+      <label>Jagah<select name="jagah" id="jagah"></select></label>
+      <label>Kitne camera<input name="camera" type="number" min="1" max="200" value="4" required></label>
+      <button class="btn">WhatsApp par bhejein</button>
+    </form>
+  </section>
+</main>
+<footer>
+  <b data-t="brand"></b>
+  <p><a class="call"></a></p><p data-t="city"></p><p data-t="address"></p><p data-t="timing"></p>
+  <small>Brand ke naam unke apne maalikon ke hain.</small>
+</footer>
+<div class="dock"><a class="btn call">📞 Call</a><a class="btn wa">WhatsApp</a></div>
+<script src="three.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
